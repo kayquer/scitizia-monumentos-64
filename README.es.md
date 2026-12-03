@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-landmarks-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-landmarks-64)** (donación opcional)
 
 **Brazil Landmarks Low Poly** es una colección gratuita de **31 monumentos y postales de Brasil en low poly**, con el aspecto retro de las consolas de 64 bits, al menos seis de cada una de las cinco regiones del país. Úsalos como piezas de escenario, hitos del horizonte, iconos de mapa, dioramas o fondos en juegos en tiempo real.
 
