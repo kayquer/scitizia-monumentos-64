@@ -1,6 +1,6 @@
 # Brazil Landmarks Low Poly: 31 low poly Brazilian landmarks in glTF/GLB (CC0)
 
-🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Mosaic with the 31 low poly Brazilian landmarks: Christ the Redeemer, Sugarloaf Mountain, Maracanã Stadium, Niterói Contemporary Art Museum, São Paulo Museum of Art, São Paulo Cable-Stayed Bridge, Botanical Garden Greenhouse, Wire Opera House, Iguazu Falls (Devil's Throat), Hercílio Luz Bridge, Gramado Gateway, São Miguel das Missões Ruins, National Congress, Cathedral of Brasília, JK Bridge, Alvorada Palace, Mother Church of Our Lady of the Rosary, Jabiru Monument, Pelourinho, Barra Lighthouse, Lacerda Elevator, Two Brothers Hills, Fort of the Three Kings, Francisco Brennand Sculpture Park, Alto da Sé, Olinda, Amazon Theatre, Ver-o-Peso Iron Market, Presépio Fort, Basilica Sanctuary of Nazaré, Fortress of São José de Macapá and Araguaia Palace](docs/landmarks-low-poly-64.jpg)
 

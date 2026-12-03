@@ -1,6 +1,6 @@
 # Brazil Landmarks Low Poly: 31 monumentos brasileiros low poly em glTF/GLB (CC0)
 
-🇧🇷 Português · **🇬🇧 [Read in English](README.md)**
+🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
 ![Mosaico com os 31 monumentos brasileiros low poly: Cristo Redentor, Pão de Açúcar, Maracanã, MAC Niterói, MASP, Ponte Estaiada, Estufa do Jardim Botânico, Ópera de Arame, Cataratas do Iguaçu (Garganta do Diabo), Ponte Hercílio Luz, Pórtico de Gramado, Ruínas de São Miguel das Missões, Congresso Nacional, Catedral de Brasília, Ponte JK, Palácio da Alvorada, Igreja Matriz de Nossa Senhora do Rosário, Monumento aos Tuiuiús, Pelourinho, Farol da Barra, Elevador Lacerda, Morro Dois Irmãos, Forte dos Reis Magos, Parque das Esculturas Francisco Brennand, Alto da Sé, Olinda, Teatro Amazonas, Ver-o-Peso, Forte do Presépio, Basílica Santuário de Nazaré, Fortaleza de São José de Macapá e Palácio Araguaia](docs/landmarks-low-poly-64.jpg)
 
